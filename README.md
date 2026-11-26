@@ -8,7 +8,7 @@
 
 - 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/mitali-sahni-726170409?utm_source=share_via&utm_content=profile&utm_medium=member_android](https://www.linkedin.com/in/mitali-sahni-726170409?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
-- 📫 How to reach me **mitalisahni8@gmail.com**
+- 📫 How to reach me **mitalisahni1@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
