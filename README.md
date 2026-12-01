@@ -2,9 +2,21 @@
 
 <h1 align="center">Hi 👋, I'm Mitali Sahni</h1>
 <h3 align="center">Aspiring Software Developer |B.Sc IT Student</h3>
+
+
 <img align="right"alt ="coding" width="400"src=https://user-images.githubusercontent.com/102985224/211582827-8fd748d6-9181-4c5f-a620-76168b861a4d.gif
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mitali-it&label=Profile%20views&color=0e75b6&style=flat" alt="mitali-it" /> </p>
+
+👩‍💻 About Me
+
+- 🎓 Currently pursuing B.Sc IT at Marwari College, Ranchi.
+- 💻 Interested in Full Stack Web Development.
+- 🌱 Learning C, C++, Java, HTML, CSS, JavaScript and PHP.
+- 🚀 Building Web Development Projects.
+- 🎯 Goal: To become a skilled Software Developer.
+- 📍 Ranchi, Jharkhand, India.
+
 
 - 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/mitali-sahni-726170409?utm_source=share_via&utm_content=profile&utm_medium=member_android](https://www.linkedin.com/in/mitali-sahni-726170409?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
