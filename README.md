@@ -8,14 +8,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mitali-it&label=Profile%20views&color=0e75b6&style=flat" alt="mitali-it" /> </p>
 
-👩‍💻 About Me
-
-- 🎓 Currently pursuing B.Sc IT at Marwari College, Ranchi.
-- 💻 Interested in Full Stack Web Development.
-- 🌱 Learning C, C++, Java, HTML, CSS, JavaScript and PHP.
-- 🚀 Building Web Development Projects.
-- 🎯 Goal: To become a skilled Software Developer.
-- 📍 Ranchi, Jharkhand, India.
 
 
 - 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/mitali-sahni-726170409?utm_source=share_via&utm_content=profile&utm_medium=member_android](https://www.linkedin.com/in/mitali-sahni-726170409?utm_source=share_via&utm_content=profile&utm_medium=member_android)
